@@ -18,7 +18,7 @@ use openxr::{
 
 pub mod bindings;
 
-pub const XR_MNDX_XDEV_SPACE_EXTENSION_NAME: &str = "XR_MNDX_xdev_space";
+pub const XR_MNDX_XDEV_SPACE_EXTENSION_NAME: &[u8] = b"XR_MNDX_xdev_space";
 
 pub trait SessionXDevExtensionMNDX {
     fn get_xdev_list(&self) -> openxr::Result<XDevList>;
