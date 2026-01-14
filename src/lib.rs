@@ -13,7 +13,7 @@ use bindings::{
 };
 use openxr::{
     AnyGraphics, Posef, Session, SystemId,
-    sys::{self, FALSE},
+    sys::{self, FALSE, Handle},
 };
 
 pub mod bindings;
